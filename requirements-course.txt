@@ -1,0 +1,8 @@
+# Optional dependencies for the course companion notebook only.
+langchain-core>=0.3.72,<2
+langchain-openai>=0.3.28,<2
+langchain-community>=0.3.27,<1
+langchain-chroma>=0.2.5,<2
+langchain-text-splitters>=0.3.9,<2
+beautifulsoup4>=4.12,<5
+jupyterlab>=4,<5
