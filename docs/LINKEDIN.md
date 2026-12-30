@@ -15,7 +15,7 @@ One lesson: a convincing answer is not enough. Users need to see the source, and
 
 The included data is clearly labeled fictional. This is an educational prototype, not vehicle diagnostic software.
 
-Code: [ADD YOUR GITHUB REPOSITORY URL]
+Code: https://github.com/quenumalfred-stack/manualmate
 
 #Python #RAG #GenerativeAI #OpenAI #LangChain #LearningInPublic
 
